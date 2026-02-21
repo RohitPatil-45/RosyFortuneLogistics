@@ -27,7 +27,7 @@ const Navbar = () => {
             </div>
             <div className="flex items-center space-x-2">
               <Mail size={16} className="text-accent" />
-              <span>rosyfortunelogistics.in</span>
+              <span>info@rosyfortunelogistics.in</span>
             </div>
           </div>
           <div className="flex items-center space-x-4">
