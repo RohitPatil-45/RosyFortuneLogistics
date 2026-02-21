@@ -49,7 +49,7 @@ const Hero = () => {
               <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={20} />
             </Link>
             <a
-              href="tel:+919876543210"
+              href="tel:+97023 59999"
               className="bg-white/5 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/10 transition-all flex items-center justify-center group"
             >
               <Phone className="mr-2 group-hover:rotate-12 transition-transform" size={20} />

@@ -25,16 +25,15 @@ const Contact = () => {
                 <Phone className="text-accent mt-1" size={20} />
                 <div>
                   <p className="font-medium">Phone</p>
-                  <p className="text-gray-300">+91 98765 43210</p>
-                  <p className="text-gray-300">+91 12345 67890</p>
+                  <p className="text-gray-300">+91 97023 59999</p>
                 </div>
               </div>
               <div className="flex items-start space-x-4">
                 <Mail className="text-accent mt-1" size={20} />
                 <div>
                   <p className="font-medium">Email</p>
-                  <p className="text-gray-300">info@rosyfortunelogistics.com</p>
-                  <p className="text-gray-300">support@rosyfortunelogistics.com</p>
+                  <p className="text-gray-300">info@rosyfortunelogistics.in</p>
+                  <p className="text-gray-300">support@rosyfortunelogistics.in</p>
                 </div>
               </div>
               <div className="flex items-start space-x-4">

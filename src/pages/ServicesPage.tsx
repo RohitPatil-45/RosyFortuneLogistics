@@ -30,7 +30,7 @@ const ServicesPage = () => {
         'Port-to-Port Connectivity'
       ],
       industries: ['Import/Export', 'Textiles', 'Heavy Machinery', 'Commodities'],
-      image: 'https://images.unsplash.com/photo-1494412651409-ae1c40159242?auto=format&fit=crop&q=80&w=800'
+      image: 'https://images.unsplash.com/photo-1755428827884-d75ff68d2a77?auto=format&fit=crop&w=800&q=80'
     },
     {
       id: 'air-freight',

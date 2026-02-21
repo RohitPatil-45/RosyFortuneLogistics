@@ -23,7 +23,7 @@ const Navbar = () => {
           <div className="flex items-center space-x-6">
             <div className="flex items-center space-x-2">
               <Phone size={16} className="text-accent" />
-              <span>+91 98765 43210</span>
+              <span>+91 97023 59999</span>
             </div>
             <div className="flex items-center space-x-2">
               <Mail size={16} className="text-accent" />
